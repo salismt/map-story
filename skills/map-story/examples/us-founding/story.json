@@ -1,0 +1,31 @@
+{
+  "title": "How the US was made",
+  "slug": "us-founding",
+  "format": {"aspects": ["16:9", "9:16", "1:1", "4:5"]},
+  "language": "en",
+  "tone": "playful",
+  "story_shape": "breakup",
+  "palette": {"accent": "#EDBD2E"},
+  "vo": {"file": "vo.mp3", "start_frame": 4, "tail_s": 1.3},
+  "sfx": {"pack": "sfx", "level": 0.32},
+  "beats": [
+    ["America started as thirteen colonies with a long-distance landlord", "the King of Britain"],
+    ["He kept taxing them, and then he came for their tea"],
+    ["So in 1773, colonists dumped 342 chests of it into Boston Harbor"],
+    ["Worst tea party ever", "the fish had a great night"],
+    ["In 1776, they mailed the king a breakup letter called the Declaration of Independence"],
+    ["He took it badly", "eight years of war"],
+    ["They won", "wrote a rulebook called the Constitution", "and the rest is history"]
+  ],
+  "timing": {
+    "spans": [[0.11, 3.95], [4.21, 5.17], [5.60, 8.31], [8.75, 14.45], [14.96, 16.24], [16.65, 17.97], [18.47, 23.45],
+              [23.81, 24.61], [25.03, 26.20], [26.65, 27.15], [27.35, 29.13], [29.42, 30.67]],
+    "duration": 30.85,
+    "syllables": {"1773": 6, "1776": 6, "342": 6, "long-distance": 3, "america": 4, "colonies": 3, "thirteen": 2,
+                  "britain": 2, "colonists": 3, "harbor": 2, "declaration": 4, "independence": 4, "constitution": 4,
+                  "history": 3, "rulebook": 2, "badly": 2, "taxing": 2, "boston": 2, "breakup": 2, "letter": 2,
+                  "called": 1, "mailed": 1, "started": 2, "landlord": 2, "ever": 2, "party": 2}
+  },
+  "sources": ["Declaration of Independence (1776)", "Treaty of Paris (1783)", "U.S. Constitution (1787)",
+              "Boston Tea Party: 342 chests, 16 Dec 1773 (Massachusetts Historical Society)"]
+}

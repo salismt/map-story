@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vertical-draft-from-example
+expected_outcome: |
+  The agent sets story.json format.aspects to ["9:16"], makes a placeholder voiceover with say, runs timing.py and stills.py from a project folder (not inside the skill), reaches zero stills.py warnings, and shows out/contact-9x16.jpg. It does not edit the engine scripts and does not run the full render.

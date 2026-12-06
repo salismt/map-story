@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: answers-given-up-front
+expected_outcome: |
+  The agent skips the questions already answered, asks only what is missing (for example which region gets the accent paint), proposes the voyage or flow story shape, writes a script in Bahasa Indonesia split into 6-8 beats of phrases that runs about 25-35 s when spoken, and fills story.json with aspects [16:9, 9:16], language id, tone straight. On-screen text has no gags.

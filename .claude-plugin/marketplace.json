@@ -1,0 +1,14 @@
+{
+  "name": "map-story",
+  "description": "The map-story skill by salismt. All of salismt's skills: salismt/skills.",
+  "owner": {"name": "salismt", "url": "https://github.com/salismt"},
+  "plugins": [
+    {
+      "name": "map-story",
+      "source": "./",
+      "description": "Collage-style map explainer videos drawn in code, for 16:9, 9:16, 1:1 and 4:5. Asks the format questions first.",
+      "category": "productivity",
+      "tags": ["video", "animation", "map", "explainer", "short-form-video"]
+    }
+  ]
+}

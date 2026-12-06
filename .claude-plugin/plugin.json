@@ -1,0 +1,11 @@
+{
+  "name": "map-story",
+  "displayName": "Map Story",
+  "version": "0.1.0",
+  "description": "Turn a voiceover into a collage-style map explainer video drawn entirely in code: an engraved paper map, a flying camera, halftone cut-outs, one accent colour, marker ink and ransom-note letters. Asks the format questions first and renders MP4s for 16:9, 9:16, 1:1 and 4:5.",
+  "author": {"name": "salismt", "url": "https://github.com/salismt"},
+  "homepage": "https://github.com/salismt/map-story",
+  "repository": "https://github.com/salismt/map-story",
+  "license": "MIT",
+  "keywords": ["video", "animation", "map", "explainer", "history", "reels", "shorts", "tiktok", "youtube"]
+}

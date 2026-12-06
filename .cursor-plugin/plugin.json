@@ -1,0 +1,9 @@
+{
+  "name": "map-story",
+  "version": "0.1.0",
+  "description": "Turn a voiceover into a collage-style map explainer video drawn entirely in code, rendered for 16:9, 9:16, 1:1 and 4:5. Asks the format questions first.",
+  "author": {"name": "salismt"},
+  "repository": "https://github.com/salismt/map-story",
+  "keywords": ["video", "animation", "map", "explainer", "short-form-video"],
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+.DS_Store
+*-workspace/
+evals/results/
+__pycache__/
+atlas_cache/
+out/
+fonts/
+vo.*
+timing.json
